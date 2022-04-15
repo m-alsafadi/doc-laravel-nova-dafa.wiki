@@ -59,5 +59,4 @@ Add this to the model Observer in saving method (model with soft delete):
 
 ## Note:
  * No need to add `order` to $fillable property.
- * 
 
