@@ -1,4 +1,4 @@
-## Requirments:
+## Requirments
 Make sure these files exists:
  * `app/Traits/THasOrderColumn.php`
  * Composer package `codi/inline-select`
@@ -6,7 +6,7 @@ Make sure these files exists:
 
 ---
 
-## Step 1:
+## Step 1
 Add this property to the resource:
 ```php
     /**
@@ -19,7 +19,7 @@ Add this property to the resource:
     public static $order_by = [[ 'order',  'desc']];
 ```
 
-## Step 2:
+## Step 2
 Use this field:
 ```php
     \Codi\InlineSelect\InlineSelect::customized([
@@ -39,13 +39,13 @@ Use this field:
     ->onlyOnIndex(),
 ```
 
-## Step 3:
+## Step 3
 Add this trait to the model:
 ```php
 use \App\Traits\THasOrderColumn;
 ```
 
-## Step 4:
+## Step 4
 Add this to the model Observer in saving method (model with soft delete):
 ```php
     public function saving(Model $model)
@@ -57,6 +57,5 @@ Add this to the model Observer in saving method (model with soft delete):
     }
 ```
 
-## Note:
- * No need to add `order` to $fillable property.
+*Note: No need to add `order` to `$fillable` property.*
 
